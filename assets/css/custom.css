@@ -1,0 +1,82 @@
+/* ************************** 
+            LOGO
+****************************/
+
+/* Logo en sidebar desplegado*/
+.ethan-logo {
+    width: 45%;
+    height: 100px;
+    margin: 16px;
+}
+
+/* Logo en sidebar compacto */
+body[sidebar-data-theme="sidebar-hide"] .sidebar-area .ethan-logo {
+    width: 80%;
+    height: 60px;
+    margin: 10px;
+}
+
+/* Logo en modo claro */
+.ethan-logo path {
+  fill: #000 !important;
+  transition: fill 0.3s ease;
+}
+
+
+.sidebar-area .Logo {
+    padding: 0;
+    border-bottom: 1px solid #ECF0FF;
+}
+
+
+/* Logo en modo oscuro */
+body[data-theme="dark"] .ethan-logo path {
+  fill: #fff !important;
+}
+
+[data-theme=dark] .sidebar-area .Logo {
+    border-color: #172036;
+}
+
+/* ********************************************* 
+           TIPÍFICACIONES BADGES
+************************************************/
+
+.tipificaciones-submenu-list {
+  list-style: none; 
+  padding-left: 1.5rem; 
+  margin: 0;
+}
+
+.tipificaciones-submenu-list li {
+  padding-left: 0.5rem;
+}
+
+/* ********************************************* 
+           INPUTS FLOAT LABEL
+************************************************/
+
+.form-floating > .form-control:focus ~ label, .form-floating > .form-control:not(:placeholder-shown) ~ label, .form-floating > .form-select:focus ~ label, .form-floating > .form-select:not([value=""]) ~ label {
+    transform: translateY(-0.5rem);
+    font-size: 0.85rem;
+    background: #fff;
+    padding: 0;
+    margin: 0px 12px;
+    height: auto;
+}
+
+/* ********************************************* 
+          HEIGHT PERSONALIZADO
+************************************************/
+.max-h-450 {
+    max-height: 450px;
+}
+
+.max-h-540 {
+    max-height: 540px;
+}
+
+.max-h-580 {
+    max-height: 580px;
+}
+

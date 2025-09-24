@@ -1,0 +1,11 @@
+/* Ethan Logo */
+.logo-ethan {
+  width: 180px;
+  height: auto;
+  color: #222; // modo claro
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .logo-ethan {
+  color: #f5f5f5; // modo oscuro
+}
